@@ -1,0 +1,2 @@
+admin@example.com
+YOUR_CLOUDMAIL_PASSWORD

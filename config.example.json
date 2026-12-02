@@ -1,3 +1,5 @@
 {
-  "signupUrl": "https://join.looplabs.meme/zh/light?invite=YOUR_INVITE"
+  "signupUrl": "https://join.looplabs.meme/zh/light?invite=YOUR_INVITE",
+  "mailBase": "https://mail.example.com",
+  "debugPort": 54539
 }
